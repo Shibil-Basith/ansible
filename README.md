@@ -36,7 +36,7 @@ sudo rm -f /etc/ssh/sshd_config.d/60-cloudimg-settings.conf
 ### Restart SSH
 
 ``` bash
-sudo systemctl restart ssh
+sudo systemctl restart sshd
 ```
 
 ### Set a password for the Ubuntu user
