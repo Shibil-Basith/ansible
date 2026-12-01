@@ -20,8 +20,6 @@ Use these names:
 Make sure all three instances are in the same VPC and can communicate
 using their **private IP addresses**.
 
-In the security group, allow **SSH (TCP port 22)** from the controller
-to both managed servers. Do not open SSH to everyone for this lab.
 
 ## 2. Prepare serverA and serverB
 
